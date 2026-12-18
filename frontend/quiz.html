@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f3f6fb">
+    <title>Quiz Master | JavaScript Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <main class="quizContain">
+
+        <header class="Quizheader">
+            <div class="headericon">
+                <div class="quizLogo">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+                <div class="headerInfo">
+                    <h1>Quiz Master</h1>
+                    <p>Test your knowledge</p>
+                </div>
+            </div>
+
+            <div class="headerRight">
+                <div class="quizCategory">
+                    <i class="fa-brands fa-square-js"></i>
+                    <span>JavaScript Quiz</span>
+                </div>
+
+                <div class="scores" aria-live="polite">
+                    <i class="fa-solid fa-trophy"></i>
+                    <div>
+                        <span class="scoreLabel">Questions Attempted</span>
+                        <p id="liveScore">00</p>
+                    </div>
+                </div>
+
+                <a href="index.html" class="exitQuiz" id="exitQuiz">
+                    <i class="fa-solid fa-xmark"></i>
+                    <span>Exit</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- Quiz progress -->
+        <section class="numberofQuestion" aria-label="Quiz progress">
+            <div class="progressTop">
+                <div class="progressTitle">
+                    <span class="progressHeading">Quiz Progress</span>
+                    <span class="questionAttempted" id="progressLabel">1 / 15</span>
+                </div>
+                <span class="progressPercentage" id="progressPercentage">7%</span>
+            </div>
+
+            <div class="progressContainer"
+                 role="progressbar"
+                 aria-valuemin="0"
+                 aria-valuemax="15"
+                 aria-valuenow="1"
+                 aria-label="Quiz progress">
+                <div class="progressBar" id="progressBar"></div>
+            </div>
+        </section>
+
+        <!-- Timer and question -->
+        <section class="TimeQuestion">
+
+            <div class="timerPanel">
+                <div class="timerHeading">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Time Remaining</span>
+                </div>
+
+                <div class="timerCircle" id="timerCircle"
+                     role="timer" aria-label="Five minute quiz countdown">
+                    <div class="timerRing">
+                        <svg class="timerSvg" viewBox="0 0 160 160" aria-hidden="true">
+                            <circle class="timerTrack" cx="80" cy="80" r="70"></circle>
+                            <circle class="timerProgress" id="timerProgress" cx="80" cy="80" r="70"></circle>
+                        </svg>
+
+                        <div class="timerContent">
+                            <p class="timeSpend" id="timer">05:00</p>
+                            <span class="timerStatus" id="timerStatus">Time Left</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="elapsedTime">
+                    <i class="fa-solid fa-hourglass-start"></i>
+                    <span>Elapsed:</span>
+                    <strong id="elapsedTimer">00:00</strong>
+                </div>
+            </div>
+
+            <div class="Question">
+                <div class="questionTop">
+                    <div class="questionTag">
+                        <i class="fa-solid fa-circle-question"></i>
+                        <span>Question</span>
+                    </div>
+                    <span class="questionNumber" id="questionNumber">01</span>
+                </div>
+
+                <div class="questionDivider"></div>
+
+                <p id="questionText">Loading question...</p>
+
+                <div class="questionHint">
+                    <i class="fa-regular fa-lightbulb"></i>
+                    <span>Select the correct answer from the options below.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Answer options -->
+        <section class="optionsSection">
+            <div class="optionsHeading">
+                <div>
+                    <h2>Choose Your Answer</h2>
+                    <p>Select one option to continue.</p>
+                </div>
+                <span class="singleChoice">
+                    <i class="fa-regular fa-circle-dot"></i>
+                    Single choice
+                </span>
+            </div>
+
+            <section class="options" id="optionsBox" aria-label="Answer choices">
+
+                <label class="option">
+                    <div class="iconOption">
+                        <span class="badge">A</span>
+                        <p class="optionValue"></p>
+                    </div>
+                    <input class="InputCheckbox" type="radio" name="answer" value="A" aria-label="Option A">
+                    <span class="optionCheck"><i class="fa-solid fa-check"></i></span>
+                </label>
+
+                <label class="option">
+                    <div class="iconOption">
+                        <span class="badge">B</span>
+                        <p class="optionValue"></p>
+                    </div>
+                    <input class="InputCheckbox" type="radio" name="answer" value="B" aria-label="Option B">
+                    <span class="optionCheck"><i class="fa-solid fa-check"></i></span>
+                </label>
+
+                <label class="option">
+                    <div class="iconOption">
+                        <span class="badge">C</span>
+                        <p class="optionValue"></p>
+                    </div>
+                    <input class="InputCheckbox" type="radio" name="answer" value="C" aria-label="Option C">
+                    <span class="optionCheck"><i class="fa-solid fa-check"></i></span>
+                </label>
+
+                <label class="option">
+                    <div class="iconOption">
+                        <span class="badge">D</span>
+                        <p class="optionValue"></p>
+                    </div>
+                    <input class="InputCheckbox" type="radio" name="answer" value="D" aria-label="Option D">
+                    <span class="optionCheck"><i class="fa-solid fa-check"></i></span>
+                </label>
+
+            </section>
+        </section>
+
+        <!-- Navigation -->
+        <footer class="Movements">
+            <button class="Movement prevButton" id="prevBtn" type="button" disabled>
+                <i class="fa-solid fa-arrow-left-long"></i>
+                <span>Previous</span>
+            </button>
+
+            <div class="navigationHint">
+                <i class="fa-solid fa-keyboard"></i>
+                <span>Take your time and choose carefully</span>
+            </div>
+
+            <div class="navigationActions">
+                <button class="Movement skipButton" id="skipBtn" type="button">
+                    <span>Skip</span>
+                    <i class="fa-solid fa-forward-step"></i>
+                </button>
+                <button class="Movement nextButton" id="nextBtn" type="button">
+                    <span>Next Question</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Test your JavaScript knowledge with Quiz Master.">
+    <title>Quiz Master | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <main class="quizContainer">
+
+        <header class="quizHeader">
+            <div class="quizLogo">
+                <i class="fa-solid fa-crown"></i>
+            </div>
+
+            <div>
+                <h1 class="quizName">Quiz Master</h1>
+                <p class="quizTopic">JavaScript Fundamentals</p>
+            </div>
+        </header>
+
+        <section class="quizInfo">
+            <div class="quizMeta">
+                <i class="fa-solid fa-list"></i>
+                <p>15 Questions</p>
+            </div>
+
+            <div class="quizMeta">
+                <i class="fa-regular fa-clock"></i>
+                <p>5 Minutes</p>
+            </div>
+        </section>
+
+        <section class="quizScore">
+            <i class="fa-solid fa-trophy"></i>
+
+            <div class="ScoreDetails">
+                <p class="ScoreValue" id="highScoreText">Start playing</p>
+                <p class="LastPlayed" id="lastPlayedText">Last played: —</p>
+            </div>
+        </section>
+
+        <section class="userWelcome">
+            <h2 id="welcomeName">Welcome to Quiz Master!</h2>
+            <p id="welcomeEmail">Test your knowledge and improve your skills.</p>
+        </section>
+
+        <a href="howtoplay.html" class="StartButton">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Start Quiz</span>
+        </a>
+
+        <footer class="quizeFooter">
+
+            <nav class="footerNav">
+
+                <a class="footerAction" href="settings.html">
+                    <span class="footerIcon">
+                        <i class="fa-solid fa-gear"></i>
+                    </span>
+                    <span class="footerLabel">Settings</span>
+                </a>
+
+                <a class="footerAction footerAction--gold" href="leaderboard.html">
+                    <span class="footerIcon">
+                        <i class="fa-solid fa-trophy"></i>
+                    </span>
+                    <span class="footerLabel">Leaderboard</span>
+                </a>
+
+                <a class="footerAction" id="authAction" href="login.html">
+                <span class="footerIcon">
+                    <i class="fa-solid fa-right-to-bracket" id="authIcon"></i>
+                </span>
+                <span class="footerLabel" id="authLabel">Login</span>
+            </a>
+
+            </nav>
+
+        </footer>
+
+    </main>
+    <script src="config.js" defer></script>
+<script src="theme.js" defer></script>
+<script src="auth.js" defer></script>
+<script src="index.js" defer></script>
+
+</body>
+</html>

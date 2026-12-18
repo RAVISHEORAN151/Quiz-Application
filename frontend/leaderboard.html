@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Master | Leaderboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <main class="leaderboardContainer">
+
+        <header class="leaderboardHeader">
+            <i class="fa-solid fa-trophy"></i>
+            <h1>Leaderboard</h1>
+            <p>Top 10 Quiz Master Players</p>
+        </header>
+
+        <section class="leaderboardSummary">
+
+            <h2>Top Performers</h2>
+
+            <div class="leaderboardTableWrapper">
+
+                <table class="leaderboardTable">
+
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Player</th>
+                            <th>Best Score</th>
+                            <th>Percentage</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="leaderboardBody">
+                        <tr>
+                            <td colspan="4">Loading leaderboard...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <a href="index.html" class="StartButton">
+            <i class="fa-solid fa-house"></i>
+            Back to Home
+        </a>
+
+    </main>
+
+    <script src="config.js"></script>
+    <script src="theme.js"></script>
+    <script src="auth.js"></script>
+    <script src="leaderboard.js"></script>
+
+</body>
+</html>

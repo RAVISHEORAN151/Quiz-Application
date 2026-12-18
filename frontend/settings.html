@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master | Settings</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <main class="settingsContainer">
+
+        <h1 class="pageTitle">Settings</h1>
+
+        <!-- Profile Settings -->
+        <section class="settingsCard">
+
+            <h2>
+                <i class="fa-solid fa-user"></i>
+                Profile
+            </h2>
+
+            <form id="profileForm">
+
+                <div class="formGroup">
+                    <label for="setName">Display Name</label>
+                    <div class="inputWrap">
+                        <input type="text" id="setName" name="name"
+                               placeholder="Your name" required>
+                    </div>
+                </div>
+
+                <div class="formGroup">
+                    <label for="setEmail">Email</label>
+                    <div class="inputWrap">
+                        <input type="email" id="setEmail" name="email"
+                               placeholder="Your email" required>
+                    </div>
+                </div>
+
+                <button class="StartButton" type="submit">
+                    Save Changes
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Quiz Settings -->
+        <section class="settingsCard">
+
+            <h2>
+                <i class="fa-solid fa-sliders"></i>
+                Quiz Settings
+            </h2>
+
+            <div class="settingRow">
+                <div>
+                    <p class="settingLabel">Sound Effects</p>
+                    <p class="settingHint">Play sounds on answers</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="soundToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="settingRow">
+                <div>
+                    <p class="settingLabel">Shuffle Questions</p>
+                    <p class="settingHint">Randomize question order</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="shuffleToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="settingRow">
+                <div>
+                    <p class="settingLabel">Dark Mode</p>
+                    <p class="settingHint">Switch between light and dark mode</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="darkToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+        </section>
+
+        <!-- Password Settings -->
+        <section class="settingsCard">
+
+            <h2>
+                <i class="fa-solid fa-shield-halved"></i>
+                Security
+            </h2>
+
+            <form id="changePasswordForm">
+
+                <div class="formGroup">
+                    <label for="currentPw">Current Password</label>
+                    <div class="inputWrap">
+                        <input type="password" id="currentPw"
+                               name="currentPassword"
+                               placeholder="Enter current password"
+                               autocomplete="current-password" required>
+                    </div>
+                </div>
+
+                <div class="formGroup">
+                    <label for="newPw">New Password</label>
+                    <div class="inputWrap">
+                        <input type="password" id="newPw"
+                               name="newPassword"
+                               placeholder="Enter new password"
+                               autocomplete="new-password" required>
+                    </div>
+                </div>
+
+                <button class="StartButton" type="submit">
+                    Update Password
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Quiz History -->
+        <section class="settingsCard">
+
+            <h2>
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                Quiz History
+            </h2>
+
+            <p>Delete all your saved quiz results.</p>
+
+            <button class="actionTile actionTile--danger"
+                    id="clearHistory" type="button">
+                <i class="fa-solid fa-trash-can"></i>
+                Delete Quiz History
+            </button>
+
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="settingsCard settings-actions">
+
+    <h2>
+        <i class="fa-solid fa-bolt"></i>
+        Quick Actions
+    </h2>
+
+    <div class="actionGrid">
+
+        <a class="actionTile" href="howtoplay.html">
+            <i class="fa-solid fa-gamepad"></i>
+            <span>How to Play</span>
+        </a>
+
+        <a class="actionTile" href="index.html">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a class="actionTile" href="leaderboard.html">
+            <i class="fa-solid fa-trophy"></i>
+            <span>Leaderboard</span>
+        </a>
+
+        <a class="actionTile" href="myresult.html">
+            <i class="fa-solid fa-clipboard-list"></i>
+            <span>My Last Quiz Result</span>
+        </a>
+
+    </div>
+
+</section>
+
+        <!-- Account Actions -->
+        <section class="settingsCard">
+
+            <h2>
+                <i class="fa-solid fa-user-shield"></i>
+                Account Management
+            </h2>
+
+            <button class="actionTile" id="logoutBtn" type="button">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>Logout</span>
+            </button>
+
+            <button class="actionTile actionTile--danger"
+                    id="deleteAccountBtn" type="button">
+                <i class="fa-solid fa-user-xmark"></i>
+                <span>Delete Account</span>
+            </button>
+
+        </section>
+
+    </main>
+     <script src="config.js" defer></script>
+    <script src="theme.js" defer></script>
+    <script src="auth.js" defer></script>
+    <script src="settings.js" defer></script>
+
+</body>
+</html>

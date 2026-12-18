@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your latest Quiz Master result and answers.">
+
+    <title>Quiz Master | My Last Result</title>
+
+    <link rel="stylesheet" href="myresult.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <main class="myResultContainer">
+
+        <!-- Header -->
+        <header class="resultHero">
+            <div class="heroTop">
+
+                <div class="logo">
+                    <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                    <span>Quiz Master</span>
+                </div>
+
+                <nav class="heroNav" aria-label="Main navigation">
+                    <a href="index.html" class="startButton">
+                        <i class="fa-solid fa-house" aria-hidden="true"></i>
+                        Home
+                    </a>
+
+                    <a href="settings.html" class="startButton">
+                        <i class="fa-solid fa-gear" aria-hidden="true"></i>
+                        Settings
+                    </a>
+                </nav>
+
+            </div>
+        </header>
+
+        <!-- Loading -->
+        <div id="loadingMessage" class="resultMessage">
+            <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+            <p>Loading your result...</p>
+        </div>
+
+        <!-- Error -->
+        <div id="errorMessage"
+             class="resultMessage errorMessage"
+             hidden>
+            Unable to load your result.
+        </div>
+
+        <!-- No Result -->
+        <div id="noResultMessage" class="resultMessage" hidden>
+
+            <i class="fa-solid fa-clipboard-question"
+               aria-hidden="true"></i>
+
+            <h2>No Quiz Result Found</h2>
+
+            <p>You have not completed any quiz yet.</p>
+
+            <a href="index.html" class="startButton">
+                Start Quiz
+            </a>
+
+        </div>
+
+        <!-- Result Content -->
+        <div id="resultContent" hidden>
+
+            <!-- Result Overview -->
+            <section class="resultOverview">
+
+                <!-- Correct -->
+                <div class="scoreCard correctCard">
+
+                    <span class="cardIcon">
+                        <i class="fa-solid fa-circle-check"
+                           aria-hidden="true"></i>
+                    </span>
+
+                    <p>Correct</p>
+                    <h2 id="correctValue">0</h2>
+
+                </div>
+
+                <!-- Missed -->
+                <div class="scoreCard missedCard">
+
+                    <span class="cardIcon">
+                        <i class="fa-solid fa-circle-xmark"
+                           aria-hidden="true"></i>
+                    </span>
+
+                    <p>Missed</p>
+                    <h2 id="wrongValue">0</h2>
+
+                </div>
+
+                <!-- Skipped -->
+                <div class="scoreCard skippedCard">
+
+                    <span class="cardIcon">
+                        <i class="fa-solid fa-forward"
+                           aria-hidden="true"></i>
+                    </span>
+
+                    <p>Skipped</p>
+                    <h2 id="skippedValue">0</h2>
+
+                </div>
+
+                <!-- Time Taken -->
+                <div class="scoreCard timeCard">
+
+                    <span class="cardIcon">
+                        <i class="fa-solid fa-clock"
+                           aria-hidden="true"></i>
+                    </span>
+
+                    <p>Time Taken</p>
+                    <h2 id="timeValue">0 sec</h2>
+
+                </div>
+
+            </section>
+
+            <!-- Question Review -->
+            <section class="questionReview">
+
+                <div class="reviewHeading">
+
+                    <h2>
+                        <i class="fa-solid fa-list-check"
+                           aria-hidden="true"></i>
+                        Question Review
+                    </h2>
+
+                    <p id="questionCount">0 Questions</p>
+
+                </div>
+
+                <div id="answersContainer"></div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Quiz Master. All rights reserved.</p>
+    </footer>
+
+    <script src="config.js" defer></script>
+    <script src="theme.js" defer></script>
+    <script src="auth.js" defer></script>
+    <script src="myresult.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master | Results</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="result-page">
+
+    <main class="result-container">
+
+        <header class="result-title">
+
+            <i class="fa-solid fa-chart-simple"></i>
+            <h1>QUIZ COMPLETED</h1>
+
+            <div class="result-divider">
+                <span></span>
+                <span class="result-circle"></span>
+                <span></span>
+            </div>
+
+        </header>
+
+        <section class="result-score">
+
+            <p class="result-comment">
+                Your results are in. Here's how you performed.
+            </p>
+
+            <div class="result-overall">
+                <span class="result-correct-count" id="correctCount">0</span>
+                <span class="result-slash">/</span>
+                <span class="result-total" id="totalQuestions">15</span>
+            </div>
+
+            <div class="result-percentage" id="percentValue">0%</div>
+
+            <div class="result-award">
+
+                <i class="fa-regular fa-star"></i>
+
+                <div class="result-suggestion">
+                    <h3 id="awardTitle">Keep Practicing!</h3>
+                    <p id="awardText">Every attempt makes you better.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="result-statistics">
+
+            <div class="result-section-divider">
+                <span></span>
+                <span>STATISTICS</span>
+                <span></span>
+            </div>
+
+            <div class="result-evaluations">
+
+                <div class="result-evaluation result-time">
+                    <i class="fa-regular fa-clock"></i>
+                    <h6>Time Taken</h6>
+                    <h3 id="timeTaken">0</h3>
+                    <p>min</p>
+                </div>
+
+                <div class="result-evaluation result-correct">
+                    <i class="fa-solid fa-check"></i>
+                    <h6>Correct</h6>
+                    <h3 id="statCorrect">0</h3>
+                    <p id="statCorrectPct">0%</p>
+                </div>
+
+                <div class="result-evaluation result-wrong">
+                    <i class="fa-solid fa-xmark"></i>
+                    <h6>Incorrect</h6>
+                    <h3 id="statWrong">0</h3>
+                    <p id="statWrongPct">0%</p>
+                </div>
+
+                <div class="result-evaluation result-skipped">
+                    <i class="fa-solid fa-minus"></i>
+                    <h6>Skipped</h6>
+                    <h3 id="statSkipped">0</h3>
+                    <p id="statSkippedPct">0%</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="result-high-score">
+
+            <div class="result-high-score-value">
+
+                <i class="fa-solid fa-trophy"></i>
+
+                <div>
+                    <h3 id="highScoreTitle">Your Best Result</h3>
+                    <p id="previousBest">Previous Best: —</p>
+                </div>
+
+            </div>
+
+            <i class="fa-regular fa-star"></i>
+
+        </section>
+
+        <section class="quizHistory">
+
+            <h2>Recent Quiz History</h2>
+
+            <ul class="result-history" id="historyList">
+                <li>Your previous quiz results will appear here.</li>
+            </ul>
+
+        </section>
+
+        <a href="quiz.html" class="result-restart">
+            <span>Retry Quiz</span>
+            <i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+
+        <footer class="result-footer">
+
+            <nav class="result-footer-nav">
+
+                <a class="result-footer-action" href="leaderboard.html">
+                    <span class="result-footer-icon">
+                        <i class="fa-solid fa-trophy"></i>
+                    </span>
+                    <span class="result-footer-label">Leaderboard</span>
+                </a>
+
+                <a class="result-footer-action" href="index.html">
+                    <span class="result-footer-icon">
+                        <i class="fa-solid fa-house"></i>
+                    </span>
+                    <span class="result-footer-label">Home</span>
+                </a>
+
+                <a class="result-footer-action" href="settings.html">
+                    <span class="result-footer-icon">
+                        <i class="fa-solid fa-gear"></i>
+                    </span>
+                    <span class="result-footer-label">Settings</span>
+                </a>
+
+            </nav>
+
+        </footer>
+
+    </main>
+    <script src="config.js" defer></script>
+<script src="theme.js" defer></script>
+<script src="QuizCompleted.js" defer></script>
+<script src="index.js" defer></script>
+
+</body>
+</html>

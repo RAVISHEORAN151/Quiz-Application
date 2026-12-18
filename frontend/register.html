@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Master | Register</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <main class="authContainer">
+    <div class="authHead">
+      <div class="quizLogo" aria-hidden="true"><i class="fa-solid fa-user-plus"></i></div>
+      <h1>Create account</h1>
+      <p>Join Quiz Master and track your progress.</p>
+    </div>
+
+    <form id="registerForm" novalidate>
+      <div class="formGroup">
+        <label for="regName">Full name</label>
+        <div class="inputWrap">
+          <i class="fa-solid fa-user" aria-hidden="true"></i>
+          <input type="text" id="regName" placeholder="John Doe" autocomplete="name" required>
+        </div>
+        <small class="errorMsg" role="alert"></small>
+      </div>
+
+      <div class="formGroup">
+        <label for="regEmail">Email</label>
+        <div class="inputWrap">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <input type="email" id="regEmail" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <small class="errorMsg" role="alert"></small>
+      </div>
+
+      <div class="formGroup">
+        <label for="regPassword">Password</label>
+        <div class="inputWrap">
+          <i class="fa-solid fa-lock" aria-hidden="true"></i>
+          <input type="password" id="regPassword" placeholder="Min 8 characters" autocomplete="new-password" required>
+          <button type="button" class="togglePw" data-target="regPassword" aria-label="Show password">
+            <i class="fa-solid fa-eye" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="pwStrength" id="pwStrength" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <small class="errorMsg" role="alert"></small>
+      </div>
+
+      <div class="formGroup">
+        <label for="regConfirm">Confirm password</label>
+        <div class="inputWrap">
+          <i class="fa-solid fa-lock" aria-hidden="true"></i>
+          <input type="password" id="regConfirm" placeholder="Re-enter password" autocomplete="new-password" required>
+        </div>
+        <small class="errorMsg" role="alert"></small>
+      </div>
+
+      <div class="formRow">
+        <label class="checkbox"><input type="checkbox" id="agreeTerms"> I agree to the Terms</label>
+      </div>
+
+      <button type="submit" class="StartButton">
+        <i class="fa-solid fa-user-plus" aria-hidden="true"></i> Create Account
+      </button>
+    </form>
+
+    <p class="authSwitch">Already have an account? <a href="login.html">Log in</a></p>
+  </main>
+  <script src="config.js"></script>
+<script src="auth.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>
