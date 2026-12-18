@@ -1,4 +1,4 @@
-import express from 'express';
-const app = express();
 
-const PORT = 5003;
+import app from './src/app.js';
+
+export default app;
